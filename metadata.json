@@ -1,0 +1,6 @@
+{
+  "name": "초등 영어 발음 리딩 코치",
+  "description": "초등 저학년 맞춤형 영어 오디오 청취, 발음 녹음/즉각 피드백, 귀여운 캐릭터 가이드, 스티커 보상 및 교사용 제출 관리 시스템",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
